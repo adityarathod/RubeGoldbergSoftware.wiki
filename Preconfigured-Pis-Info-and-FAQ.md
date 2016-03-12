@@ -1,4 +1,5 @@
-*Note: If you are new to the Raspberry Pi, head on over to _Raspberry Pi: Getting Started_ on the sidebar to the right.*
+**Note: If you are new to the Raspberry Pi, head on over to _Raspberry Pi: Getting Started_ on the sidebar to the right.**
+
 If you have a Raspberry Pi with the preconfigured image, you have all the necessary software and modifications to keep your Pi up to date and ready to use.
 ### Commands You Can Use
 | Command |            Function           |
