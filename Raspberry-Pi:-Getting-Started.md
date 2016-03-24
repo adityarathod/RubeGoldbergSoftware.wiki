@@ -1,9 +1,10 @@
 ### What is a Raspberry Pi?
 A Raspberry Pi is a full-fledged, tiny, credit-card-sized computer running Linux, a free and open operating system.
 
-### Video
-[![Watch Video](http://img.youtube.com/vi/l5S93YZNF0U/0.jpg)](http://www.youtube.com/watch?v=l5S93YZNF0U "Raspberry Pi Setup")
+### Instructional Video
+[![Watch Video](http://img.youtube.com/vi/l5S93YZNF0U/0.jpg)](http://www.youtube.com/embed/l5S93YZNF0U/?vq=hd720 "Raspberry Pi Setup")
 
+Watch it in 720p for the best experience.
 ### How to Get Started
 1. Take the included SD card and insert it snugly into the slot **label-side down.** Don't worry about it sticking out- just be careful not to bend the card while it is in the slot.
 2. Plug in an Ethernet (wired Internet) cable into the jack on the Raspberry Pi. 
